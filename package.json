@@ -1,0 +1,40 @@
+{
+  "name": "sqbbb",
+  "version": "1.0.0",
+  "description": "Excel to readable PDF reporting app",
+  "main": "server.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "node scripts/background-worker.js",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1037.0",
+    "@google-cloud/bigquery": "^8.1.1",
+    "@google-cloud/vertexai": "^1.12.0",
+    "@google/genai": "^1.50.1",
+    "@hookform/resolvers": "^5.2.2",
+    "@tanstack/react-query": "^5.100.5",
+    "chartjs-node-canvas": "^5.0.0",
+    "date-fns": "^4.1.0",
+    "formidable": "^3.5.4",
+    "framer-motion": "^12.38.0",
+    "googleapis": "^171.4.0",
+    "next": "^16.2.4",
+    "pdfkit": "^0.18.0",
+    "pg": "^8.20.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-hook-form": "^7.73.1",
+    "recharts": "^3.8.1",
+    "snowflake-sdk": "^2.4.0",
+    "xlsx": "^0.18.5",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.12"
+  }
+}

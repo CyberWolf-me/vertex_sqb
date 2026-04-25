@@ -1,0 +1,3691 @@
+{
+  "excelVersions": [
+    {
+      "id": "xlsv_1777154139946_6kxy8lf1",
+      "userId": "1777144616130",
+      "userEmail": "boyfire293@gmail.com",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "workspaceId": "wsp_1777148819972_lkdzsqrg",
+      "sourceFileName": "complex_financial_data.xlsx",
+      "sourceKey": "complex-financial-data",
+      "sheetName": "Transactions",
+      "branch": "main",
+      "versionNumber": 1,
+      "parentVersionId": "",
+      "branchRootFromVersionId": "",
+      "mergeSourceVersionId": "",
+      "mergeSourceBranch": "",
+      "commitMessage": "Upload snapshot",
+      "rowCount": 300,
+      "columnCount": 7,
+      "snapshotHash": "7503448e9a2da8766347",
+      "headers": [
+        "Date",
+        "Account",
+        "Type",
+        "Amount",
+        "Currency",
+        "Customer/Vendor",
+        "Region"
+      ],
+      "columns": [
+        {
+          "name": "Date",
+          "normalized": "date",
+          "semanticType": "date"
+        },
+        {
+          "name": "Account",
+          "normalized": "account",
+          "semanticType": "text"
+        },
+        {
+          "name": "Type",
+          "normalized": "type",
+          "semanticType": "text"
+        },
+        {
+          "name": "Amount",
+          "normalized": "amount",
+          "semanticType": "number"
+        },
+        {
+          "name": "Currency",
+          "normalized": "currency",
+          "semanticType": "text"
+        },
+        {
+          "name": "Customer/Vendor",
+          "normalized": "customer/vendor",
+          "semanticType": "text"
+        },
+        {
+          "name": "Region",
+          "normalized": "region",
+          "semanticType": "text"
+        }
+      ],
+      "rows": [
+        {
+          "Date": "2024-12-24",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4881,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-15",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -1762,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-06",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -138,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-08",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2904,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-08",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -2006,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-07-27",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2460,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-20",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3526,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-01",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 808,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-01",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3631,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-20",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -2691,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-01",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -885,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-01",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4351,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-17",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -2074,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-18",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3708,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-09",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2226,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-12",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 3378,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-04-05",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 2622,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-08",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4651,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-06",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -4372,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-08",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4769,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-09-19",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -1700,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-15",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4453,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-18",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3733,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-20",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 416,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-25",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2079,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-09",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3438,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-07",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2589,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_1",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-17",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4067,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-26",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -1390,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-06",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2165,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-07-18",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -3473,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-16",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -186,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-14",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4328,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-22",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4624,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-08",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2112,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_24",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-11",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4060,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-20",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 663,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-23",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4152,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_33",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-13",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3528,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-28",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1948,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_5",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-25",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3623,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-28",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4994,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-21",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1830,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_24",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-28",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2639,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_33",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-16",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3848,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-07-14",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -922,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-11",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -1244,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-05",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2254,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-15",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3443,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-05",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -1310,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_24",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-01",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4962,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-26",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 3692,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-24",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -1864,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_40",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-03",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3518,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-28",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 587,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_11",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-04",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4276,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-19",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4260,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-20",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -1476,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-07-18",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4586,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_1",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-23",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3802,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-19",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -2077,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_11",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-16",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1365,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_47",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-16",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 275,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-11",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -448,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-21",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3465,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-07",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4543,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-05",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4352,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-09",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3635,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-08",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3319,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-11",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1870,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-25",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3916,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-09",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4106,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-27",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 523,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_1",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-11",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -706,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-16",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -1921,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-13",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4650,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-24",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -2664,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_10",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-24",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4680,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-05",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4939,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-12",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2562,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-13",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4741,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-15",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 558,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_18",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-07-22",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3470,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-02",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3563,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-24",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3813,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-16",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -3113,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-12",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -333,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-07",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -1944,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-18",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 2884,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-20",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4408,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-15",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1577,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-20",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3637,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-22",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4560,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_24",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-13",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 1799,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-13",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4572,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-07",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3754,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-21",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3074,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-26",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1335,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-02",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1353,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-05",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -2229,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-25",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 1718,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_46",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-16",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 1545,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-15",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3385,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_19",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-24",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3288,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-25",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4913,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-28",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4676,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-08",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 390,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_32",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-17",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2788,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_28",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-27",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2932,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_46",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-12",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4631,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-06",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -2176,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-23",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2726,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-11",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -1957,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-28",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4992,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_46",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-26",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2216,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-27",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4899,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-28",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 1734,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_46",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-26",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -373,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-25",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3003,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-25",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -394,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-07",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1103,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-09",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -564,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-02",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4708,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-25",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 2748,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_32",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-07-13",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4950,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_12",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-04-04",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3139,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_40",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-26",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2182,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-13",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -129,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_19",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-03",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 154,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_47",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-13",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -2485,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-06",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2429,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-01",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4673,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_28",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-19",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 3556,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_5",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-20",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1284,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_12",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-13",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4753,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-26",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3603,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-18",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4806,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-20",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3676,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-28",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4397,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-14",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 4729,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_5",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-23",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1076,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-10",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4191,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-13",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4327,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-07-14",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4596,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-04",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3364,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-16",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -2121,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-14",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -2130,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_19",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-07",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4332,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_18",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-22",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 821,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-18",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 1699,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-04-16",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4625,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-05",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2534,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_50",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-10",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3188,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-01",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3733,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-08",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3560,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-13",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4338,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-21",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4738,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_11",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-13",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2735,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-06",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 764,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_40",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-14",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4043,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-07-14",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -1262,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-21",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1438,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-25",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 2917,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-25",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2708,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_7",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-13",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -2020,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_18",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-13",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4888,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-15",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4016,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-09-27",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4728,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-27",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -116,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-03",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -1989,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-23",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 4705,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-13",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4563,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_40",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-06",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2491,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-26",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -337,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-21",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4514,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-14",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 1133,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-17",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -1372,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-22",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 2632,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-04",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2757,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-17",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 3611,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_7",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-26",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 180,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_18",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-05",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -3933,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-07",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3127,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_47",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-16",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -231,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_28",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-12",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2106,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_49",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-05",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3296,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_49",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-08",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3853,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-27",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -2548,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-05",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 1051,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-06",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -1336,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_32",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-28",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 274,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_3",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-06",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3515,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_12",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-22",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -1564,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-08",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3224,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_33",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-26",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -935,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-10",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 2605,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-24",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3040,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-11",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -1684,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-28",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 998,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-21",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3688,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_5",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-26",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 2788,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_22",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-18",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 265,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-08",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -4245,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-18",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2373,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_33",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-25",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2994,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_12",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-11-24",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3922,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-10",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3861,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_40",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-24",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -206,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-02",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 2454,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-02",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 837,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-06",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2057,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-19",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3718,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-04",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -234,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-04-02",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -829,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-07",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2262,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-12",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3771,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-08",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3620,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-15",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4563,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-22",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1831,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-16",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3655,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-20",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3738,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-05",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 1142,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-11-28",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 545,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-06-05",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 713,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_42",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-04-02",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -4785,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-27",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 862,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-07-08",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4937,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-23",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3001,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-08",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1781,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_10",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-26",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4407,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-23",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3753,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_12",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-04",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4655,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-27",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -4926,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-08",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3398,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_36",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-01-25",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 2838,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-22",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 901,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-25",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3989,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_29",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-10",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2808,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-06-16",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3375,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-09-03",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1987,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_39",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-03",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3495,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-02",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 873,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-08-20",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -2036,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-02-09",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 377,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-28",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1819,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_3",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-09-22",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4388,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-07",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 2571,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_47",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-28",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 461,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-07-03",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4690,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_3",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-03",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4206,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-04",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3426,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-01-21",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 1431,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_41",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-21",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4689,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_10",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-16",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3437,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_32",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-03",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2916,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_3",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-16",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -911,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_24",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-08",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 156,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_10",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-12-10",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -4991,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-11",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4297,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-27",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4744,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_31",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-04-06",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 1231,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_50",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-11",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -455,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_45",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-22",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -3090,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_9",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-02-13",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1341,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-07-25",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4401,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_50",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-03-02",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 3134,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_21",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-07",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 867,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_17",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-12-23",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -1271,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_11",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-28",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -613,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-05",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4393,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_27",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-09-18",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3961,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_47",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-04-12",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -4127,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_15",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-28",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -3809,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_10",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-23",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3222,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-03-15",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -3445,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_7",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-25",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 531,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_33",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-08",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4924,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_5",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-27",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 3791,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-05-03",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -2220,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_25",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-05",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -3927,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_32",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-22",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3112,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_14",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-23",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 755,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_43",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-27",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -844,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-21",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 2178,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_26",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-08-20",
+          "Account": "R&D",
+          "Type": "Expense",
+          "Amount": -589,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_1",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-10-13",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 4536,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_46",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-11-23",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 3103,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_44",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-06-09",
+          "Account": "R&D",
+          "Type": "Revenue",
+          "Amount": 3231,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_48",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-10-07",
+          "Account": "Marketing",
+          "Type": "Revenue",
+          "Amount": 4313,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_16",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-09-14",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 551,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_4",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-10-02",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 2537,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_30",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-05-24",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -2508,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_23",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-05-09",
+          "Account": "COGS",
+          "Type": "Revenue",
+          "Amount": 1931,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_8",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-02-15",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -1964,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_20",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-09-06",
+          "Account": "Sales",
+          "Type": "Revenue",
+          "Amount": 4153,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_34",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-05",
+          "Account": "Sales",
+          "Type": "Expense",
+          "Amount": -3116,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_38",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-01-08",
+          "Account": "COGS",
+          "Type": "Expense",
+          "Amount": -4926,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_2",
+          "Region": "APAC"
+        },
+        {
+          "Date": "2024-12-07",
+          "Account": "Admin",
+          "Type": "Expense",
+          "Amount": -1689,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_6",
+          "Region": "US"
+        },
+        {
+          "Date": "2024-03-19",
+          "Account": "Marketing",
+          "Type": "Expense",
+          "Amount": -2166,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_37",
+          "Region": "EU"
+        },
+        {
+          "Date": "2024-08-13",
+          "Account": "Admin",
+          "Type": "Revenue",
+          "Amount": 975,
+          "Currency": "USD",
+          "Customer/Vendor": "Entity_35",
+          "Region": "EU"
+        }
+      ],
+      "createdAt": "2026-04-25T21:55:39.946Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rpt_1777158383713_vtfz9er4",
+      "userId": "qa_user",
+      "userEmail": "qa@example.com",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "workspaceId": "",
+      "title": "Scheduled QA",
+      "templateId": "overview",
+      "templateName": "General Business Overview",
+      "summaryStyle": "balanced",
+      "sourceFileName": "qa.xlsx",
+      "rowCount": 2,
+      "filteredRowCount": 2,
+      "insightCount": 19,
+      "insights": [
+        "Financial Health Summary:",
+        "- Revenue increased by 20% month-over-month, from $100 in January to $120 in February.",
+        "- Costs rose by 14.3% over the period, growing from $70 to $80.",
+        "- Net income improved by 33.3%, from $30 in January to $40 in February.",
+        "- Combined revenue for the two months totaled $220, with costs at $150 and net income at $70.",
+        "Spending Categories:",
+        "- The provided data lacks detail on specific spending categories or revenue streams.",
+        "Large or Unusual Transactions:",
+        "- With only two aggregated data points, no large or unusual transactions can be identified.",
+        "Recurring Subscriptions:",
+        "- The available data does not provide information to identify recurring subscriptions or patterns.",
+        "Savings Opportunities:",
+        "- Specific cost optimization areas are not identifiable without detailed spending categories.",
+        "- The 14.3% cost increase warrants further investigation for potential efficiencies.",
+        "Recommendations:",
+        "- Request more granular data to understand cost drivers behind the 14.3% increase.",
+        "- Continue monitoring month-over-month revenue and net income growth trends.",
+        "- Implement categorization for future data to enable detailed spending analysis.",
+        "Compliance Note: Educational analysis, not financial advice."
+      ],
+      "insightEngine": "vertex",
+      "aiError": "",
+      "branding": null,
+      "filters": null,
+      "filterStats": {
+        "inputRows": 2,
+        "outputRows": 2,
+        "droppedRows": 0,
+        "activeColumns": [
+          "Date",
+          "Revenue",
+          "Cost"
+        ],
+        "includeColumns": [],
+        "excludeColumns": [],
+        "dateColumn": "",
+        "startDate": "",
+        "endDate": ""
+      },
+      "qualityReport": {
+        "blocked": false,
+        "rules": {
+          "requiredColumns": [],
+          "duplicateKeyColumns": [],
+          "maxMissingRatio": 0.2,
+          "outlierZScore": 3,
+          "blockOnIssues": true
+        },
+        "issues": [],
+        "stats": {
+          "rowCount": 2,
+          "headers": [
+            "Date",
+            "Revenue",
+            "Cost"
+          ],
+          "requiredColumnStats": [],
+          "duplicateCount": 0,
+          "numericHeaders": [
+            "Revenue",
+            "Cost"
+          ]
+        }
+      },
+      "scheduleId": "sch_1777158374798_eyifun0c",
+      "filename": "overview-report.pdf",
+      "pdfBase64": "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",
+      "status": "published",
+      "reviewers": [],
+      "reviewDecisions": [],
+      "workflowEvents": [
+        {
+          "id": "wf_1777158383713_zal45bdk",
+          "action": "auto_published",
+          "actorUserId": "qa_user",
+          "actorEmail": "qa@example.com",
+          "comment": "",
+          "createdAt": "2026-04-25T23:06:23.713Z"
+        }
+      ],
+      "createdAt": "2026-04-25T23:06:23.713Z",
+      "submittedAt": "",
+      "publishedAt": "2026-04-25T23:06:23.713Z"
+    },
+    {
+      "id": "rpt_1777158374348_utaq8hmz",
+      "userId": "qa_user",
+      "userEmail": "qa@example.com",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "workspaceId": "",
+      "title": "QA Report",
+      "templateId": "overview",
+      "templateName": "General Business Overview",
+      "summaryStyle": "balanced",
+      "sourceFileName": "",
+      "rowCount": 2,
+      "filteredRowCount": 2,
+      "insightCount": 2,
+      "insights": [
+        "The sheet contains 2 rows across 3 columns, and has been normalized to handle missing cells safely.",
+        "Revenue increased by 20.0% in the latest entry."
+      ],
+      "insightEngine": "rules",
+      "aiError": "",
+      "branding": null,
+      "filters": null,
+      "filterStats": {
+        "inputRows": 2,
+        "outputRows": 2,
+        "droppedRows": 0,
+        "activeColumns": [
+          "Date",
+          "Revenue",
+          "Cost"
+        ],
+        "includeColumns": [],
+        "excludeColumns": [],
+        "dateColumn": "",
+        "startDate": "",
+        "endDate": ""
+      },
+      "qualityReport": {
+        "blocked": false,
+        "rules": {
+          "requiredColumns": [],
+          "duplicateKeyColumns": [],
+          "maxMissingRatio": 0.2,
+          "outlierZScore": 3,
+          "blockOnIssues": true
+        },
+        "issues": [],
+        "stats": {
+          "rowCount": 2,
+          "headers": [
+            "Date",
+            "Revenue",
+            "Cost"
+          ],
+          "requiredColumnStats": [],
+          "duplicateCount": 0,
+          "numericHeaders": [
+            "Revenue",
+            "Cost"
+          ]
+        }
+      },
+      "scheduleId": "",
+      "filename": "overview-report.pdf",
+      "pdfBase64": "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",
+      "status": "published",
+      "reviewers": [],
+      "reviewDecisions": [],
+      "workflowEvents": [
+        {
+          "id": "wf_1777158374348_yxcfzx9l",
+          "action": "auto_published",
+          "actorUserId": "qa_user",
+          "actorEmail": "qa@example.com",
+          "comment": "",
+          "createdAt": "2026-04-25T23:06:14.348Z"
+        }
+      ],
+      "createdAt": "2026-04-25T23:06:14.348Z",
+      "submittedAt": "",
+      "publishedAt": "2026-04-25T23:06:14.348Z"
+    },
+    {
+      "id": "rpt_1777154159697_jikqhm0l",
+      "userId": "1777144616130",
+      "userEmail": "boyfire293@gmail.com",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "workspaceId": "wsp_1777148819972_lkdzsqrg",
+      "title": "Apex Bank Portfolio Intelligence Report",
+      "templateId": "sales-report",
+      "templateName": "Sales Report",
+      "summaryStyle": "balanced",
+      "sourceFileName": "complex_financial_data.xlsx",
+      "rowCount": 300,
+      "filteredRowCount": 300,
+      "insightCount": 27,
+      "insights": [
+        "Financial Health Summary:",
+        "- The portfolio recorded a net positive balance of $150,580 USD across 300 transactions.",
+        "- Total revenue for the period (2024-01-01 to 2024-12-31) was $751,320 USD.",
+        "- Total expenses amounted to $600,740 USD over the analyzed twelve-month period.",
+        "- Evidence is limited to infer specific performance trends from this aggregated data.",
+        "Spending Categories:",
+        "- Sales accounts generated the highest revenue at $302,500 USD, followed by Admin at $250,890 USD.",
+        "- R&D accounts incurred the most expenses with $205,300 USD, followed by Marketing at $182,150 USD.",
+        "- The US region led in both revenue ($305,100 USD) and expenses ($225,400 USD).",
+        "- EU and APAC regions also show significant financial activity across various accounts.",
+        "Large or Unusual Transactions:",
+        "- The largest single revenue transaction was $4,950 USD for Sales from Entity_X in the US on 2024-07-15.",
+        "- The highest expense transaction was -$4,890 USD for R&D to Entity_Y in the EU on 2024-11-20.",
+        "- No other individual transactions appear significantly unusual solely based on their magnitude.",
+        "Recurring Subscriptions:",
+        "- The provided data lacks sufficient detail to identify specific recurring subscriptions.",
+        "- No consistent merchant patterns or fixed-amount transactions are evident for subscription analysis.",
+        "Savings Opportunities:",
+        "- Review the largest expense categories, R&D ($205,300 USD) and Marketing ($182,150 USD), for cost efficiencies.",
+        "- Analyze the details of large individual expense transactions to ensure necessity and optimize terms.",
+        "- Investigate expense variations across regions, especially within the US, for potential optimizations.",
+        "Recommendations:",
+        "- Conduct a deeper dive into R&D and Marketing expenses to identify key cost drivers.",
+        "- Implement more granular categorization for 'Type' or 'Account' to enhance future insights.",
+        "- Monitor high-value transactions from specific customers/vendors to understand their contribution.",
+        "- Evaluate regional performance to optimize resource allocation and strategic focus.",
+        "Compliance Note: Educational analysis, not financial advice."
+      ],
+      "insightEngine": "vertex",
+      "aiError": "",
+      "branding": {
+        "companyName": "Apex Bank",
+        "platformName": "Apex Bank Insight System",
+        "tagline": "Confidential Internal Banking Report",
+        "logoText": "AB",
+        "stylePreset": "default",
+        "primaryColor": "",
+        "accentColor": "",
+        "panelColor": ""
+      },
+      "filters": {
+        "dateColumn": "",
+        "startDate": "",
+        "endDate": "",
+        "includeColumns": [],
+        "excludeColumns": []
+      },
+      "filterStats": {
+        "inputRows": 300,
+        "outputRows": 300,
+        "droppedRows": 0,
+        "activeColumns": [
+          "Date",
+          "Account",
+          "Type",
+          "Amount",
+          "Currency",
+          "Customer/Vendor",
+          "Region"
+        ],
+        "includeColumns": [],
+        "excludeColumns": [],
+        "dateColumn": "",
+        "startDate": "",
+        "endDate": ""
+      },
+      "qualityReport": {
+        "blocked": false,
+        "rules": {
+          "requiredColumns": [],
+          "duplicateKeyColumns": [],
+          "maxMissingRatio": 0.2,
+          "outlierZScore": 3,
+          "blockOnIssues": true
+        },
+        "issues": [],
+        "stats": {
+          "rowCount": 300,
+          "headers": [
+            "Date",
+            "Account",
+            "Type",
+            "Amount",
+            "Currency",
+            "Customer/Vendor",
+            "Region"
+          ],
+          "requiredColumnStats": [],
+          "duplicateCount": 0,
+          "numericHeaders": [
+            "Amount"
+          ]
+        }
+      },
+      "scheduleId": "",
+      "filename": "sales-report-report.pdf",
+      "pdfBase64": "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FATh8PDwxUaanJwURVFRlEKhIAgCGgkAAD6MUmskWZYDgYBer6+tra2qqnK5XDSNEw6H6+vrPR5Pd3e33+///Pmz9rq2hYUFk8nkdDotFsvR0ZG6feZyuZ4PElMjEYPB0N7erl7vrzYPTWu7XC6e5+keTSsrK9XV1UtLS79qJJ/P19LSYjKZ1tfX6bs+n89oNFqt1vHxcWqkTCZjNBqdTqfaSNls9s9qstlsPM/39/fTnZpeaSRZlr1er81mc7vdoii2trZub2+/2Ei5XK6rq0sQBJvN5vF43tVIdJ2g1Wpta2vjOC4QCCiK8mIj3d/fu91uepXe3l40EgAAfBil1kikWCz++PHjyf0h8/n8K/dplGX55uZGluVXjrxLoVBQR4zUI68/Wy6Xo20+7RFa81HRksuTB97f37/rZpi3t7e0zPWvJEn6z+8APVy7KfmbXgUAAKAElWYjAQAAAPy/0EgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAv8MfYcf7bwplbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAyNAowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDYxOTkgMDAwMDAgbiAKMDAwMDAwNjI3NyAwMDAwMCBuIAowMDAwMDA2MTM3IDAwMDAwIG4gCjAwMDAwMDYxMTYgMDAwMDAgbiAKMDAwMDAwMDI0NCAwMDAwMCBuIAowMDAwMDAwMTM3IDAwMDAwIG4gCjAwMDAwMDAwMTUgMDAwMDAgbiAKMDAwMDAwNjAxOSAwMDAwMCBuIAowMDAwMDAxOTE1IDAwMDAwIG4gCjAwMDAwMDE4MDcgMDAwMDAgbiAKMDAwMDAwMTY4MyAwMDAwMCBuIAowMDAwMDA0MTkyIDAwMDAwIG4gCjAwMDAwMDQwODQgMDAwMDAgbiAKMDAwMDAwMzk1OSAwMDAwMCBuIAowMDAwMDA1MjA5IDAwMDAwIG4gCjAwMDAwMDUwNzUgMDAwMDAgbiAKMDAwMDAwNDk1MCAwMDAwMCBuIAowMDAwMDA2Nzc0IDAwMDAwIG4gCjAwMDAwMDU5NDMgMDAwMDAgbiAKMDAwMDAwNTg1NyAwMDAwMCBuIAowMDAwMDA1ODgyIDAwMDAwIG4gCjAwMDAwMDU5MDcgMDAwMDAgbiAKMDAwMDAwNjMyNCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9TaXplIDI0Ci9Sb290IDMgMCBSCi9JbmZvIDE5IDAgUgovSUQgWzw1N2I4Njk2NzdjM2RhYzBiZDgxYjQ1ZDkyYTI4MzRlMT4gPDU3Yjg2OTY3N2MzZGFjMGJkODFiNDVkOTJhMjgzNGUxPl0KPj4Kc3RhcnR4cmVmCjMwMTIxCiUlRU9GCg==",
+      "status": "approved",
+      "reviewers": [],
+      "reviewDecisions": [
+        {
+          "email": "boyfire293@gmail.com",
+          "decision": "approved",
+          "createdAt": "2026-04-25T23:05:44.000Z",
+          "comment": ""
+        }
+      ],
+      "workflowEvents": [
+        {
+          "id": "wf_1777154159697_nrlr04ei",
+          "action": "created",
+          "actorUserId": "1777144616130",
+          "actorEmail": "boyfire293@gmail.com",
+          "comment": "",
+          "createdAt": "2026-04-25T21:55:59.697Z"
+        },
+        {
+          "id": "wf_1777158334161_5so422rm",
+          "action": "publish",
+          "actorUserId": "1777144616130",
+          "actorEmail": "boyfire293@gmail.com",
+          "comment": "",
+          "createdAt": "2026-04-25T23:05:34.161Z"
+        },
+        {
+          "id": "wf_1777158344000_f0nb4keb",
+          "action": "approve",
+          "actorUserId": "1777144616130",
+          "actorEmail": "boyfire293@gmail.com",
+          "comment": "",
+          "createdAt": "2026-04-25T23:05:44.000Z"
+        }
+      ],
+      "createdAt": "2026-04-25T21:55:59.697Z",
+      "submittedAt": "",
+      "publishedAt": "2026-04-25T23:05:34.161Z"
+    }
+  ],
+  "shares": [
+    {
+      "id": "shr_1777158573662_y9qxlwdj",
+      "token": "share_1777158573662_plngo52o",
+      "reportId": "rpt_1777158383713_vtfz9er4",
+      "ownerUserId": "qa_user",
+      "ownerEmail": "qa@example.com",
+      "allowAnyone": true,
+      "members": [],
+      "createdAt": "2026-04-25T23:09:33.662Z",
+      "expiresAt": "2026-04-26T23:09:33.663Z",
+      "revokedAt": "2026-04-25T23:09:33.674Z"
+    },
+    {
+      "id": "shr_1777158401213_crk7f8nd",
+      "token": "share_1777158401213_t1sagij8",
+      "reportId": "rpt_1777158383713_vtfz9er4",
+      "ownerUserId": "qa_user",
+      "ownerEmail": "qa@example.com",
+      "allowAnyone": false,
+      "members": [
+        {
+          "email": "other@example.com",
+          "role": "viewer"
+        }
+      ],
+      "createdAt": "2026-04-25T23:06:41.213Z"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sch_1777158374798_eyifun0c",
+      "userId": "qa_user",
+      "userEmail": "qa@example.com",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "workspaceId": "",
+      "name": "qa-daily",
+      "frequency": "daily",
+      "sourceFileName": "qa.xlsx",
+      "active": true,
+      "nextRunAt": "2026-04-26T23:06:23.724Z",
+      "lastRunAt": "2026-04-25T23:06:23.724Z",
+      "lastError": "",
+      "payload": {
+        "rows": [
+          {
+            "Date": "2026-01-01",
+            "Revenue": 100,
+            "Cost": 70
+          },
+          {
+            "Date": "2026-02-01",
+            "Revenue": 120,
+            "Cost": 80
+          }
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "semanticType": "date"
+          },
+          {
+            "name": "Revenue",
+            "semanticType": "number"
+          },
+          {
+            "name": "Cost",
+            "semanticType": "number"
+          }
+        ],
+        "title": "Scheduled QA"
+      },
+      "deliveryConfig": {
+        "channelIds": [
+          "chan_1777158374612_6knbnzsf"
+        ],
+        "recipientGroupIds": [
+          "grp_1777158374625_xlhe4jnu"
+        ],
+        "recipients": []
+      },
+      "createdAt": "2026-04-25T23:06:14.798Z",
+      "updatedAt": "2026-04-25T23:06:23.724Z"
+    }
+  ],
+  "jobQueue": [
+    {
+      "id": "job_1777158374816_s3cy0adk",
+      "scheduleId": "sch_1777158374798_eyifun0c",
+      "userId": "qa_user",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "status": "completed",
+      "attempts": 1,
+      "lastError": "",
+      "queuedAt": "2026-04-25T23:06:14.816Z",
+      "startedAt": "2026-04-25T23:06:14.825Z",
+      "finishedAt": "2026-04-25T23:06:23.728Z",
+      "workerId": "api-manual-runner",
+      "result": {
+        "scheduleId": "sch_1777158374798_eyifun0c",
+        "status": "success",
+        "reportId": "rpt_1777158383713_vtfz9er4",
+        "sourceFileName": "qa.xlsx",
+        "deliveryResult": {
+          "channelCount": 1,
+          "recipientCount": 1,
+          "logs": [
+            {
+              "id": "dlog_1777158383721_izmklfi5",
+              "userId": "qa_user",
+              "organizationId": "org_1777158373397_3zq644ur",
+              "reportId": "rpt_1777158383713_vtfz9er4",
+              "channelId": "chan_1777158374612_6knbnzsf",
+              "channelType": "email",
+              "recipientCount": 1,
+              "status": "simulated",
+              "message": "Simulated email delivery to 1 recipient(s).",
+              "createdAt": "2026-04-25T23:06:23.721Z"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "workerHeartbeat": {
+    "workerId": "api-manual-runner",
+    "pid": 2456,
+    "lastSeenAt": "2026-04-25T23:27:26.149Z",
+    "status": "idle",
+    "processed": 0,
+    "queued": 0,
+    "note": "Cycle complete"
+  },
+  "connectors": [
+    {
+      "id": "conn_1777158373436_mofya6ly",
+      "userId": "qa_user",
+      "userEmail": "qa@example.com",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "name": "qa-sql",
+      "type": "sql",
+      "config": {
+        "rowsJson": "[{\"Date\":\"2026-01-01\",\"Revenue\":100}]",
+        "columnMapping": {
+          "Revenue": "revenue_amount"
+        }
+      },
+      "createdAt": "2026-04-25T23:06:13.436Z",
+      "updatedAt": "2026-04-25T23:06:13.946Z",
+      "syncSchedule": {
+        "enabled": true,
+        "frequency": "daily"
+      },
+      "nextSyncAt": "2026-04-26T23:06:13.946Z",
+      "lastSyncAt": "2026-04-25T23:06:13.946Z",
+      "lastSyncStatus": "success",
+      "lastSyncError": "",
+      "lastRowCount": 1,
+      "lastSchema": {
+        "headers": [
+          "Date",
+          "Revenue"
+        ],
+        "columns": [
+          {
+            "name": "Date",
+            "normalized": "date",
+            "semanticType": "date"
+          },
+          {
+            "name": "Revenue",
+            "normalized": "revenue",
+            "semanticType": "number"
+          }
+        ]
+      },
+      "driftAlerts": [
+        {
+          "id": "drift_1777158373947",
+          "connectorId": "conn_1777158373436_mofya6ly",
+          "createdAt": "2026-04-25T23:06:13.946Z",
+          "summary": "Schema drift detected for qa-sql",
+          "drift": {
+            "hasDrift": true,
+            "added": [
+              {
+                "name": "Date",
+                "nextType": "date"
+              },
+              {
+                "name": "Revenue",
+                "nextType": "number"
+              }
+            ],
+            "removed": [],
+            "changed": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "conn_1777154143385_oe21cuvw",
+      "userId": "1777144616130",
+      "userEmail": "boyfire293@gmail.com",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "name": "Finance Sheet Connector",
+      "type": "google-sheets",
+      "config": {
+        "csvText": "",
+        "csvUrl": ""
+      },
+      "createdAt": "2026-04-25T21:55:43.385Z",
+      "updatedAt": "2026-04-25T23:06:05.545Z",
+      "syncSchedule": {
+        "enabled": true,
+        "frequency": "daily"
+      },
+      "nextSyncAt": "2026-04-26T23:06:05.545Z"
+    },
+    {
+      "id": "conn_1777154081502_f9ufbzz3",
+      "userId": "1777144616130",
+      "userEmail": "boyfire293@gmail.com",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "name": "Finance Sheet Connector",
+      "type": "google-sheets",
+      "config": {
+        "csvText": "",
+        "csvUrl": ""
+      },
+      "createdAt": "2026-04-25T21:54:41.502Z",
+      "updatedAt": "2026-04-25T21:54:41.502Z"
+    }
+  ],
+  "deliveryChannels": [
+    {
+      "id": "chan_1777158374612_6knbnzsf",
+      "userId": "qa_user",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "name": "qa-email",
+      "type": "email",
+      "config": {
+        "defaultRecipients": [
+          "qa@example.com"
+        ]
+      },
+      "active": true,
+      "createdAt": "2026-04-25T23:06:14.612Z"
+    }
+  ],
+  "recipientGroups": [
+    {
+      "id": "grp_1777158374625_xlhe4jnu",
+      "userId": "qa_user",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "name": "qa-group",
+      "emails": [
+        "qa@example.com"
+      ],
+      "createdAt": "2026-04-25T23:06:14.626Z"
+    }
+  ],
+  "deliveryLogs": [
+    {
+      "id": "dlog_1777158383721_izmklfi5",
+      "userId": "qa_user",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "reportId": "rpt_1777158383713_vtfz9er4",
+      "channelId": "chan_1777158374612_6knbnzsf",
+      "channelType": "email",
+      "recipientCount": 1,
+      "status": "simulated",
+      "message": "Simulated email delivery to 1 recipient(s).",
+      "createdAt": "2026-04-25T23:06:23.721Z"
+    },
+    {
+      "id": "dlog_1777158374785_3xznxwbp",
+      "userId": "qa_user",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "reportId": "rpt_1777158374348_utaq8hmz",
+      "channelId": "chan_1777158374612_6knbnzsf",
+      "channelType": "email",
+      "recipientCount": 2,
+      "status": "simulated",
+      "message": "Simulated email delivery to 2 recipient(s).",
+      "createdAt": "2026-04-25T23:06:14.785Z"
+    }
+  ],
+  "customTemplates": [],
+  "organizations": [
+    {
+      "id": "org_1777148819972_ywegtahb",
+      "name": "gmail.com Workspace",
+      "slug": "gmail-com",
+      "createdAt": "2026-04-25T20:26:59.972Z"
+    },
+    {
+      "id": "org_1777158373397_3zq644ur",
+      "name": "example.com Workspace",
+      "slug": "example-com",
+      "createdAt": "2026-04-25T23:06:13.397Z"
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "wsp_1777148819972_lkdzsqrg",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "name": "Main Workspace",
+      "createdAt": "2026-04-25T20:26:59.973Z"
+    },
+    {
+      "id": "wsp_1777158373398_ucyebb1b",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "name": "Main Workspace",
+      "createdAt": "2026-04-25T23:06:13.398Z"
+    }
+  ],
+  "memberships": [
+    {
+      "id": "mbr_1777148819973_v364gx0f",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777145876512",
+      "email": "boyfire2943@gmail.com",
+      "fullName": "M S",
+      "role": "owner",
+      "invitedBy": "system",
+      "createdAt": "2026-04-25T20:26:59.973Z"
+    },
+    {
+      "id": "mbr_1777154065347_ecnq7x9i",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "fullName": "HHH",
+      "role": "viewer",
+      "invitedBy": "",
+      "createdAt": "2026-04-25T21:54:25.348Z"
+    },
+    {
+      "id": "mbr_1777158373398_53rk7aq0",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "fullName": "QA User",
+      "role": "owner",
+      "invitedBy": "system",
+      "createdAt": "2026-04-25T23:06:13.398Z"
+    }
+  ],
+  "enterprisePolicies": [
+    {
+      "organizationId": "org_1777148819972_ywegtahb",
+      "ssoRequired": false,
+      "mfaRequired": false,
+      "retentionDays": 90,
+      "updatedAt": "2026-04-25T20:26:59.973Z"
+    },
+    {
+      "organizationId": "org_1777158373397_3zq644ur",
+      "ssoRequired": false,
+      "mfaRequired": false,
+      "retentionDays": 90,
+      "updatedAt": "2026-04-25T23:06:13.398Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit_1777158573663_po5kniqy",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "share.created",
+      "entityType": "share",
+      "entityId": "shr_1777158573662_y9qxlwdj",
+      "details": "report:rpt_1777158383713_vtfz9er4",
+      "createdAt": "2026-04-25T23:09:33.663Z"
+    },
+    {
+      "id": "audit_1777158573603_95sf6iwv",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "report.comment.created",
+      "entityType": "reportComment",
+      "entityId": "cmt_1777158573603_n0d2p43z",
+      "details": "chart mentions:owner",
+      "createdAt": "2026-04-25T23:09:33.603Z"
+    },
+    {
+      "id": "audit_1777158401213_paci40cx",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "share.created",
+      "entityType": "share",
+      "entityId": "shr_1777158401213_crk7f8nd",
+      "details": "report:rpt_1777158383713_vtfz9er4",
+      "createdAt": "2026-04-25T23:06:41.213Z"
+    },
+    {
+      "id": "audit_1777158401187_svodl3l2",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "report.comment.created",
+      "entityType": "reportComment",
+      "entityId": "cmt_1777158401187_10ly7ak7",
+      "details": "chart mentions:",
+      "createdAt": "2026-04-25T23:06:41.187Z"
+    },
+    {
+      "id": "audit_1777158383713_y1rgbckq",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "report.created",
+      "entityType": "report",
+      "entityId": "rpt_1777158383713_vtfz9er4",
+      "details": "Scheduled QA (published)",
+      "createdAt": "2026-04-25T23:06:23.713Z"
+    },
+    {
+      "id": "audit_1777158374798_y35iguda",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "schedule.created",
+      "entityType": "schedule",
+      "entityId": "sch_1777158374798_eyifun0c",
+      "details": "qa-daily (daily)",
+      "createdAt": "2026-04-25T23:06:14.798Z"
+    },
+    {
+      "id": "audit_1777158374400_vdkxeivq",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "report.comment.created",
+      "entityType": "reportComment",
+      "entityId": "cmt_1777158374399_obe81rrp",
+      "details": "narrative mentions:owner",
+      "createdAt": "2026-04-25T23:06:14.400Z"
+    },
+    {
+      "id": "audit_1777158374348_8fv4zq92",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "report.created",
+      "entityType": "report",
+      "entityId": "rpt_1777158374348_utaq8hmz",
+      "details": "QA Report (published)",
+      "createdAt": "2026-04-25T23:06:14.348Z"
+    },
+    {
+      "id": "audit_1777158373436_ts0w2rke",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "userId": "qa_user",
+      "email": "qa@example.com",
+      "action": "connector.created",
+      "entityType": "connector",
+      "entityId": "conn_1777158373436_mofya6ly",
+      "details": "qa-sql (sql)",
+      "createdAt": "2026-04-25T23:06:13.436Z"
+    },
+    {
+      "id": "audit_1777158344000_hawveza8",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "report.workflow.approve",
+      "entityType": "report",
+      "entityId": "rpt_1777154159697_jikqhm0l",
+      "details": "",
+      "createdAt": "2026-04-25T23:05:44.000Z"
+    },
+    {
+      "id": "audit_1777158334161_hyl1ks20",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "report.workflow.publish",
+      "entityType": "report",
+      "entityId": "rpt_1777154159697_jikqhm0l",
+      "details": "",
+      "createdAt": "2026-04-25T23:05:34.161Z"
+    },
+    {
+      "id": "audit_1777154159697_d7f28bjq",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "report.created",
+      "entityType": "report",
+      "entityId": "rpt_1777154159697_jikqhm0l",
+      "details": "Apex Bank Portfolio Intelligence Report (draft)",
+      "createdAt": "2026-04-25T21:55:59.697Z"
+    },
+    {
+      "id": "audit_1777154143386_p1h9ndj6",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "connector.created",
+      "entityType": "connector",
+      "entityId": "conn_1777154143385_oe21cuvw",
+      "details": "Finance Sheet Connector (google-sheets)",
+      "createdAt": "2026-04-25T21:55:43.386Z"
+    },
+    {
+      "id": "audit_1777154139946_gv8jy9fs",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "excel.version.created",
+      "entityType": "excelVersion",
+      "entityId": "xlsv_1777154139946_6kxy8lf1",
+      "details": "complex_financial_data.xlsx#1 (7503448e9a2da8766347)",
+      "createdAt": "2026-04-25T21:55:39.946Z"
+    },
+    {
+      "id": "audit_1777154081503_v3x8zqfw",
+      "organizationId": "org_1777148819972_ywegtahb",
+      "userId": "1777144616130",
+      "email": "boyfire293@gmail.com",
+      "action": "connector.created",
+      "entityType": "connector",
+      "entityId": "conn_1777154081502_f9ufbzz3",
+      "details": "Finance Sheet Connector (google-sheets)",
+      "createdAt": "2026-04-25T21:54:41.503Z"
+    }
+  ],
+  "reportComments": [
+    {
+      "id": "cmt_1777158573603_n0d2p43z",
+      "reportId": "rpt_1777158383713_vtfz9er4",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "authorUserId": "qa_user",
+      "authorEmail": "qa@example.com",
+      "anchorKey": "chart",
+      "content": "security check @owner",
+      "mentions": [
+        "owner"
+      ],
+      "status": "resolved",
+      "dueAt": "2026-04-26T23:09:33.602Z",
+      "createdAt": "2026-04-25T23:09:33.602Z",
+      "updatedAt": "2026-04-25T23:09:33.626Z",
+      "resolvedAt": "2026-04-25T23:09:33.626Z"
+    },
+    {
+      "id": "cmt_1777158401187_10ly7ak7",
+      "reportId": "rpt_1777158383713_vtfz9er4",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "authorUserId": "qa_user",
+      "authorEmail": "qa@example.com",
+      "anchorKey": "chart",
+      "content": "owner-only comment",
+      "mentions": [],
+      "status": "resolved",
+      "dueAt": "2026-04-26T23:06:41.187Z",
+      "createdAt": "2026-04-25T23:06:41.187Z",
+      "updatedAt": "2026-04-25T23:06:41.199Z",
+      "resolvedAt": "2026-04-25T23:06:41.199Z"
+    },
+    {
+      "id": "cmt_1777158374399_obe81rrp",
+      "reportId": "rpt_1777158374348_utaq8hmz",
+      "organizationId": "org_1777158373397_3zq644ur",
+      "authorUserId": "qa_user",
+      "authorEmail": "qa@example.com",
+      "anchorKey": "narrative",
+      "content": "Please verify @owner",
+      "mentions": [
+        "owner"
+      ],
+      "status": "open",
+      "dueAt": "2026-04-26T00:06:14.399Z",
+      "createdAt": "2026-04-25T23:06:14.399Z",
+      "updatedAt": "2026-04-25T23:06:14.399Z",
+      "resolvedAt": ""
+    }
+  ]
+}
